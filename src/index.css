@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --color-bg: #0b0f1a;
+  --color-surface: #121a2b;
+  --color-surface-2: #19233a;
+  --color-surface-3: #22304d;
+  --color-line: rgb(255 255 255 / 0.08);
+  --color-ink: #eef2ff;
+  --color-muted: #9aa8c3;
+  --color-dim: #64748b;
+  --color-brand: #8b5cf6;
+  --color-brand-2: #f97316;
+  --color-good: #22c55e;
+  --color-bad: #f43f5e;
+  --color-gold: #fbbf24;
+  --color-ice: #7dd3fc;
+  --animate-pop: pop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4);
+  --animate-shake: shake 0.4s ease-in-out;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.6); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  html {
+    background: var(--color-bg);
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    touch-action: manipulation;
+    -webkit-user-select: none;
+    user-select: none;
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: default;
+  }
+  input,
+  select {
+    font-size: 16px; /* prevents iOS zoom on focus */
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+@utility pt-safe {
+  padding-top: max(env(safe-area-inset-top), 12px);
+}
+@utility pb-safe {
+  padding-bottom: max(env(safe-area-inset-bottom), 12px);
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+@utility grad-brand {
+  background-image: linear-gradient(135deg, #8b5cf6 0%, #d946ef 50%, #f97316 100%);
+}
+@utility grad-gold {
+  background-image: linear-gradient(135deg, #fde68a 0%, #fbbf24 45%, #f97316 100%);
+}
+@utility text-grad {
+  background-image: linear-gradient(90deg, #c4b5fd, #f0abfc 45%, #fdba74);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
