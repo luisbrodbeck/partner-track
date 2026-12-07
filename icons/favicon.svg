@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#231a52"/>
+      <stop offset="0.55" stop-color="#121829"/>
+      <stop offset="1" stop-color="#0b0f1a"/>
+    </linearGradient>
+    <linearGradient id="ln" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#ff7a45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.74" cy="0.3" r="0.42">
+      <stop offset="0" stop-color="#ffc53d" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffc53d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g transform="translate(256 256) scale(1) translate(-256 -256)">
+    <rect width="512" height="512" fill="url(#glow)"/>
+    <g fill="#ffffff" fill-opacity="0.07">
+      <rect x="104" y="330" width="56" height="90" rx="10"/>
+      <rect x="184" y="282" width="56" height="138" rx="10"/>
+      <rect x="264" y="300" width="56" height="120" rx="10"/>
+      <rect x="344" y="214" width="56" height="206" rx="10"/>
+    </g>
+    <polyline points="112,352 200,268 276,310 372,196" fill="none" stroke="url(#ln)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="372.0,88.0 387.9,128.2 431.0,130.8 397.7,158.3 408.4,200.2 372.0,177.0 335.6,200.2 346.3,158.3 313.0,130.8 356.1,128.2" fill="#ffc53d" stroke="#ffe08a" stroke-width="6" stroke-linejoin="round"/>
+  </g>
+</svg>
