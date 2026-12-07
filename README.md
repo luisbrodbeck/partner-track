@@ -18,7 +18,7 @@ npm test         # Unit-Tests (Generatoren, Fragenbanken, Spiellogik)
 npm run build    # Typecheck + Production-Build (dist/)
 ```
 
-Für GitHub Pages wird mit `BASE_PATH=/partner-track/ npm run build` gebaut und `dist/` in den Branch `gh-pages` gelegt.
+`npm run deploy` baut mit `BASE_PATH=/partner-track/` und veröffentlicht `dist/` im Branch `gh-pages` (GitHub Pages).
 
 ## Inhalte
 

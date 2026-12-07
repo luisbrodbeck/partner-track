@@ -10,7 +10,8 @@
     "preview": "vite preview --host",
     "test": "vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "icons": "node scripts/gen-icons.mjs"
+    "icons": "node scripts/gen-icons.mjs",
+    "deploy": "sh scripts/deploy.sh"
   },
   "dependencies": {
     "canvas-confetti": "^1.9.4",
